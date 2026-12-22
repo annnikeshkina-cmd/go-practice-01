@@ -10,7 +10,7 @@
 | 4 |	[Интерфейсы, ошибки и консольное приложение](cmd/practice_4/README.md)|
 | 5 | [Пакеты, Git, JSON и первые тесты](cmd/practice_5/task-cli-json/README.md)|
 | 6 |	[PostgreSQL, SQL и связанные таблицы](cmd/practice_6/06-postgresql-sql/README.md) |	
-| 7 |	Работа с PostgreSQL через GORM |
+| 7 |	[Работа с PostgreSQL через GORM](cmd/task-db/README.md) |
 | 8 | HTTP-сервер на стандартной библиотеке | 
 | 9 | HTTP API на Gin: маршруты и валидация |
 | 10 | CRUD API: Gin, GORM и PostgreSQL |
